@@ -22,7 +22,7 @@ export const LOG_DIR = path.join(DATA_DIR, "logs");
 
 /** Contact string in the User-Agent, so site operators can reach a human. */
 export const USER_AGENT =
-  "MapleBenefitsBot/1.0 (non-commercial benefits directory; +https://maplebenefits.pages.dev; ryan.xu282@gmail.com)";
+  "MapleBenefitsBot/1.0 (non-commercial benefits directory; +https://getmaplebenefits.ca; ryan.xu282@gmail.com)";
 
 /** Minimum delay between requests to the SAME host. Politeness, not speed. */
 export const PER_HOST_DELAY_MS = 2_000;

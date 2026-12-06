@@ -4,7 +4,7 @@ A free, private, non-commercial web app that helps people in Canada discover
 government benefits they may be eligible for, estimate the value, and learn how
 to apply. Covers **federal + British Columbia** benefits (29 in total).
 
-Live: https://maplebenefits.pages.dev
+Live: https://getmaplebenefits.ca
 
 > General guidance only — not legal, financial, or tax advice. Not affiliated
 > with any government. Every benefit links to its official source.
